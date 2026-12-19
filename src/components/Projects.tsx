@@ -14,6 +14,14 @@ type Project = {
 
 const projects: Project[] = [
   {
+    category: 'Edge AI & UAV',
+    title: 'C-UAS Unified \u2014 Edge Counter-UAS on Jetson + Pixhawk',
+    description:
+      'Real-time aerial target pipeline for NVIDIA Jetson Orin paired with a Pixhawk flight controller: a TensorRT YOLO11n detector, a MobileNetV3 bird/clutter/drone classifier, an 8-state Kalman tracker with range estimation, a deterministic supervisor state machine, and a safety-gated MAVLink velocity follower. A FastAPI + WebSocket HUD streams live video and telemetry to multiple clients.',
+    tags: ['Python', 'YOLO11n', 'TensorRT', 'MAVLink', 'Jetson Orin', 'Pixhawk'],
+    link: { label: 'View on GitHub', href: 'https://github.com/Ujjwal339/C-UAS' },
+  },
+  {
     category: 'RTL Design',
     title: '5-Stage Pipelined RV32I RISC-V Processor',
     description:
@@ -37,7 +45,7 @@ const projects: Project[] = [
       { value: '80%', label: 'Power Reduction' },
       { value: 'DRC \u2713', label: 'Sign-Off' },
     ],
-    link: { label: 'View on GitHub', href: 'https://github.com/Ujjwal339/cshm-fir-filter-asic' },
+    link: { label: 'View on GitHub', href: 'https://github.com/Ujjwal339/CSHM-fir-filter-asic' },
   },
   {
     category: 'Machine Learning',
@@ -67,6 +75,7 @@ const projects: Project[] = [
       'Quantile XGBoost models (P10/P50/P90) forecasting e-commerce ad revenue across Google, Bing, and Meta Ads, with SHAP explainability and a live Streamlit demo with budget sliders. Finished Top 10 at NetElixir\u2019s AIgnition 3.0 hackathon.',
     tags: ['XGBoost', 'SHAP', 'Streamlit', 'Gemini API'],
     stats: [{ value: 'Top 10', label: 'AIgnition 3.0' }],
+    link: { label: 'View on GitHub', href: 'https://github.com/Ujjwal339/NetElixir-Revenue-Forecaster' },
   },
   {
     category: 'Embedded C',
@@ -89,14 +98,15 @@ const projects: Project[] = [
     description:
       'End-to-end IoT surveillance on a Raspberry Pi 3 \u2014 a libcamera image-acquisition pipeline in Python paired with the Telegram Bot API for real-time cross-network transmission, plus an auto-restart watchdog for unattended uptime.',
     tags: ['Raspberry Pi 3', 'Python', 'libcamera', 'Telegram Bot API'],
-    link: { label: 'View on GitHub', href: 'https://github.com/Ujjwal339/servillance-camera-using-telegram-bot-and-rasberry-pi3' },
+    link: { label: 'View on GitHub', href: 'https://github.com/Ujjwal339/surveillance-camera-using-telegram-bot-and-raspberry-pi3' },
   },
 ]
 
 const alsoBuilt = [
+  'Arduino line-following robot \u2014 5-channel IR sensor array with dual PWM motor control',
+  'Robo-War combat bot \u2014 FlySky 5-channel RC differential-drive controller with fail-safe',
+  'Real-time object detection server \u2014 YOLOv3-SPP + OpenCV + Flask',
   'Pixhawk-based quadcopter (IIT Dhanbad UAV bootcamp)',
-  'SGP4 satellite tracker with dual stepper motors',
-  'Interactive cinematic-scroll birthday website (vanilla HTML/CSS/JS, canvas animation)',
 ]
 
 export default function Projects() {
