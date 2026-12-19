@@ -7,7 +7,7 @@ const stats = [
   { value: '+5.174 ns', label: 'FPGA Timing Slack' },
   { value: '80%', label: 'ASIC Power Reduction' },
   { value: 'R\u00b2=0.95', label: 'Edge AI Model' },
-  { value: '8.02', label: 'CGPA' },
+  { value: '8.33', label: 'CGPA' },
 ]
 
 export default function Hero() {
