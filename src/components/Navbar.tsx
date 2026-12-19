@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import ResumeMenu from './ResumeMenu'
 
 const INK = '#ffffff'
 const ACCENT = '#C98A54'
@@ -48,17 +49,8 @@ export default function Navbar() {
         ))}
       </div>
 
-      {/* Resume CTA */}
-      <a
-        href="/resume.pdf"
-        download
-        style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '8px 16px', borderRadius: '999px', border: '1px solid rgba(255,255,255,0.28)', fontSize: '13px', fontWeight: 600, color: INK, textDecoration: 'none', transition: 'border-color 0.2s ease, background 0.2s ease' }}
-        onMouseEnter={(e) => { (e.currentTarget as HTMLAnchorElement).style.borderColor = ACCENT; (e.currentTarget as HTMLAnchorElement).style.background = 'rgba(201,138,84,0.1)' }}
-        onMouseLeave={(e) => { (e.currentTarget as HTMLAnchorElement).style.borderColor = 'rgba(255,255,255,0.28)'; (e.currentTarget as HTMLAnchorElement).style.background = 'transparent' }}
-      >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3v13m0 0-4-4m4 4 4-4M4 20h16" /></svg>
-        Resume
-      </a>
+      {/* Resume dropdown */}
+      <ResumeMenu />
     </motion.div>
   )
 }

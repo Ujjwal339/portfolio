@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { resumes } from './resumes'
 
 const INK = '#ffffff'
 const ACCENT = '#C98A54'
@@ -64,6 +65,22 @@ export default function Contact() {
             {link.label}
           </a>
         ))}
+      </div>
+
+      <div style={{ marginTop: '36px' }}>
+        <div style={{ fontSize: '13px', fontWeight: 600, color: 'rgba(255,255,255,0.5)', marginBottom: '12px' }}>Download my resume</div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+          {resumes.map((r) => (
+            <a
+              key={r.file}
+              href={r.file}
+              download={r.name}
+              style={{ fontSize: '13px', fontWeight: 500, color: 'rgba(255,255,255,0.85)', textDecoration: 'none', border: '1px solid rgba(255,255,255,0.2)', borderRadius: '999px', padding: '8px 16px' }}
+            >
+              {r.label}
+            </a>
+          ))}
+        </div>
       </div>
 
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px 24px', marginTop: '24px' }}>

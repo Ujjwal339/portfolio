@@ -62,7 +62,7 @@ export default function Hero() {
             style={{ display: 'inline-flex', alignItems: 'center', gap: '9px', marginBottom: '20px', padding: '6px 14px 6px 10px', borderRadius: '999px', border: '1px solid rgba(255,255,255,0.16)', background: 'rgba(255,255,255,0.05)' }}
           >
             <span className="animate-pulse" style={{ width: '7px', height: '7px', borderRadius: '999px', background: ACCENT }} />
-            <span style={{ fontSize: '13px', color: 'rgba(255,255,255,0.85)', fontWeight: 500 }}>Open to VLSI, Embedded Systems &amp; ML roles </span>
+            <span style={{ fontSize: '13px', color: 'rgba(255,255,255,0.85)', fontWeight: 500 }}>Open to VLSI &amp; Embedded Systems roles</span>
           </motion.div>
 
           <motion.h1
