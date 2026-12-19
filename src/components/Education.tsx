@@ -18,7 +18,7 @@ export default function Education() {
 
         <div style={{ display: 'flex', gap: '40px', flexWrap: 'wrap', marginBottom: '24px' }}>
           <div>
-            <div style={{ fontSize: '24px', fontWeight: 700, color: ACCENT, fontFamily: "'Playfair Display', Georgia, serif" }}>8.02</div>
+            <div style={{ fontSize: '24px', fontWeight: 700, color: ACCENT, fontFamily: "'Playfair Display', Georgia, serif" }}>8.33</div>
             <div style={{ fontSize: '10.5px', color: 'rgba(255,255,255,0.5)', textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '2px' }}>CGPA</div>
           </div>
         </div>
